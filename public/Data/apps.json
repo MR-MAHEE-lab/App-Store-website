@@ -1,0 +1,362 @@
+[
+  {
+    "image": "https://i.pinimg.com/1200x/5f/78/17/5f78178026dc8e3f53f8e329df736850.jpg",
+    "title": "NoteFlow",
+    "companyName": "Scribe Labs",
+    "id": 1,
+    "description": "NoteFlow is a comprehensive and beautifully designed note-taking application that aims to enhance productivity and organization for students, professionals, and creative individuals. It provides a seamless experience for capturing ideas, reminders, and essential information in a structured and visually appealing way. The app supports markdown formatting, allowing users to create headings, bullet points, numbered lists, code snippets, and even insert images or links, making it ideal for both simple notes and detailed documentation. NoteFlow includes advanced search functionality so that users can quickly locate specific notes or topics even within large collections. The app also offers tag and notebook organization, helping users categorize and manage their notes efficiently. Cloud synchronization ensures that notes are always updated and accessible across multiple devices, whether on a desktop, tablet, or mobile phone. Offline access allows uninterrupted note-taking without an internet connection, automatically syncing when back online. Users can customize the interface, choose from different themes, and enjoy a clean and distraction-free workspace. With its user-friendly design, rich feature set, and reliable performance, NoteFlow has earned trust among over 1.5 million users worldwide. The app supports collaboration, sharing, and export options, making it suitable for personal, educational, and professional purposes. NoteFlow is the perfect tool to streamline your workflow, stay organized, and ensure that your ideas and notes are always safely stored and easily retrievable. It combines simplicity with advanced functionality, catering to all note-taking needs in one elegant platform.",
+    "size": "22MB",
+    "reviews": 1200,
+    "ratingAvg": 4.6,
+    "downloads": "3M",
+    "ratings": [
+      { "name": "1 star", "count": 50 },
+      { "name": "2 star", "count": 30 },
+      { "name": "3 star", "count": 120 },
+      { "name": "4 star", "count": 300 },
+      { "name": "5 star", "count": 700 }
+    ]
+  },
+  {
+    "image": "https://i.pinimg.com/1200x/3e/4e/83/3e4e83ecb133c19f2a08fc9fb5ea9f11.jpg",
+    "title": "FitTrack",
+    "companyName": "Healthify",
+    "id": 2,
+    "description": "FitTrack is a robust and intuitive fitness tracking app designed to help users maintain a healthy lifestyle by monitoring workouts, nutrition, and overall wellness. The app provides an engaging and user-friendly interface where users can log exercises, track calories, set smart fitness goals, and monitor progress over time. FitTrack offers personalized workout recommendations based on user preferences, fitness level, and objectives, making it suitable for beginners and experienced athletes alike. Nutrition tracking allows users to log meals, analyze macronutrients, and receive helpful insights to improve dietary habits. The app also supports integration with wearable devices and smart fitness trackers, providing real-time feedback and comprehensive analytics. FitTrack includes social and motivational features such as challenges, community forums, and achievement badges to encourage consistent progress. Users can set reminders, track sleep patterns, and monitor hydration levels, creating a holistic approach to health management. With its advanced analytics, interactive graphs, and visually appealing dashboard, FitTrack makes it easy to monitor trends and make informed decisions. The app ensures data security and privacy, giving users confidence in storing personal health information. With over 1.2 million downloads and an average rating of 4.2 stars from 980 reviews, FitTrack has become a trusted companion for those seeking to improve their fitness journey and adopt sustainable healthy habits, providing the tools and insights necessary for lasting results.",
+    "size": "34MB",
+    "reviews": 980,
+    "ratingAvg": 4.2,
+    "downloads": "1.2M",
+    "ratings": [
+      { "name": "1 star", "count": 40 },
+      { "name": "2 star", "count": 35 },
+      { "name": "3 star", "count": 200 },
+      { "name": "4 star", "count": 300 },
+      { "name": "5 star", "count": 405 }
+    ]
+  },
+  {
+    "image": "https://i.pinimg.com/736x/78/30/b1/7830b1bd6817c015fce02a75fcafc027.jpg",
+    "title": "PocketChef",
+    "companyName": "KitchenWorks",
+    "id": 3,
+    "description": "PocketChef is a comprehensive cooking companion designed for home cooks, beginners, and culinary enthusiasts. The app offers a vast library of quick and easy-to-follow recipes for breakfast, lunch, dinner, and snacks, making it simple to prepare delicious meals at home. PocketChef provides step-by-step cooking guides with detailed instructions, photos, and timers to ensure that recipes are executed perfectly. Users can create and manage grocery lists, track ingredients, and plan meals efficiently to reduce waste and save time. The app also includes advanced search and filter options, allowing users to find recipes based on dietary preferences, ingredients on hand, cuisine type, or cooking difficulty. PocketChef encourages creativity in the kitchen by suggesting variations, substitutions, and personalized recipe recommendations. Its intuitive interface and smart organization features make meal planning effortless, while the app also supports saving favorite recipes, sharing them with friends, or exporting for offline use. With an active community of food lovers, users can explore trending recipes, share tips, and participate in challenges. PocketChef has gained popularity with over 900,000 downloads and 600 reviews, averaging 4.6 stars. It is the perfect companion for anyone seeking to cook efficiently, explore new culinary ideas, and enjoy the art of home cooking in a structured, enjoyable, and reliable way.",
+    "size": "28MB",
+    "reviews": 600,
+    "ratingAvg": 4.6,
+    "downloads": "0.9M",
+    "ratings": [
+      { "name": "1 star", "count": 20 },
+      { "name": "2 star", "count": 10 },
+      { "name": "3 star", "count": 70 },
+      { "name": "4 star", "count": 200 },
+      { "name": "5 star", "count": 300 }
+    ]
+  },
+  {
+    "image": "https://i.pinimg.com/1200x/92/ca/9d/92ca9d74035e874a00e38cc8db507ed9.jpg",
+    "title": "SkyNews",
+    "companyName": "MediaFlow",
+    "id": 4,
+    "description": "SkyNews is a personalized news application designed to provide users with up-to-date information on global and local events, tailored to their interests. The app aggregates news from multiple trusted sources, covering politics, business, technology, entertainment, sports, and lifestyle. Users can customize their news feed, choosing topics, regions, and preferred sources, ensuring they only see content that matters to them. SkyNews supports offline reading, allowing articles and podcasts to be saved for access without an internet connection. The app also integrates podcasts, videos, and live news streams, giving users a dynamic and engaging news experience. Advanced features include push notifications for breaking news, keyword alerts, and topic recommendations powered by AI. The user-friendly interface and intuitive navigation make exploring news effortless, while sharing and bookmarking articles ensures important information is easy to reference. SkyNews also emphasizes reliable reporting, verifying sources to maintain accuracy and credibility. With over 450,000 downloads and an average rating of 4.0 from 400 reviews, SkyNews is trusted by users seeking an informative, personalized, and convenient news application. It is ideal for anyone wanting to stay informed, explore diverse perspectives, and access news anytime, anywhere on mobile devices.",
+    "size": "40MB",
+    "reviews": 400,
+    "ratingAvg": 4.0,
+    "downloads": "0.45M",
+    "ratings": [
+      { "name": "1 star", "count": 30 },
+      { "name": "2 star", "count": 25 },
+      { "name": "3 star", "count": 100 },
+      { "name": "4 star", "count": 145 },
+      { "name": "5 star", "count": 100 }
+    ]
+  },
+  {
+    "image": "https://i.pinimg.com/1200x/e0/86/49/e086499ba5047450b83f06499c38d996.jpg",
+    "title": "BudgetBuddy",
+    "companyName": "FinanceGen",
+    "id": 5,
+    "description":  "BudgetBuddy is a smart and intuitive personal finance application designed to help users manage their money, track expenses, and achieve financial goals with ease. The app provides automatic expense categorization by syncing with users’ bank accounts, making it effortless to see where money is going and identify areas for saving. BudgetBuddy offers budget planning tools, allowing users to set monthly limits for different categories such as groceries, entertainment, transportation, and bills. Detailed analytics and interactive charts help users understand spending patterns, monitor trends, and make informed financial decisions. The app also supports goal setting, such as saving for a vacation, emergency fund, or specific purchase, and provides progress tracking to keep users motivated. Users can set reminders for bill payments, receive notifications about overspending, and review weekly or monthly summaries. Security is a priority, with encryption and secure login ensuring sensitive financial information is protected. The app features a clean, user-friendly interface that simplifies budgeting and makes it accessible for beginners and experienced users alike. With over 800,000 downloads and an average rating of 4.4 from 720 reviews, BudgetBuddy has become a reliable companion for anyone looking to take control of their finances, reduce unnecessary spending, and adopt healthy financial habits for long-term stability and success. It combines smart technology with an easy-to-use interface to make managing personal finances both efficient and stress-free.",
+    "size": "18MB",
+    "reviews": 720,
+    "ratingAvg": 4.4,
+    "downloads": "0.8M",
+    "ratings": [
+      { "name": "1 star", "count": 25 },
+      { "name": "2 star", "count": 20 },
+      { "name": "3 star", "count": 150 },
+      { "name": "4 star", "count": 200 },
+      { "name": "5 star", "count": 325 }
+    ]
+  },
+  {
+    "image": "https://i.pinimg.com/1200x/72/28/0b/72280be85a272f0cd1638af6cccfb439.jpg",
+    "title": "Figma Pro",
+    "companyName": "StudyWorks",
+    "id": 6,
+    "description": "Figma Pro is a powerful and interactive learning application designed to enhance study habits through the creation and management of digital flashcards and spaced repetition techniques. The app allows students and learners of all levels to create custom flashcards for various subjects, upload images, and include multimedia content to make studying more engaging and effective. Figma Pro leverages the spaced repetition method to ensure users retain knowledge efficiently by reminding them of critical information at optimized intervals. It includes pre-made flashcard sets for popular topics and courses, allowing users to quickly access high-quality study material. The app tracks progress with analytics, highlighting areas of strength and concepts that need more focus. Users can categorize flashcards by topic, difficulty, or course, making organization intuitive and efficient. Collaborative features enable sharing flashcards with peers or study groups, fostering a collaborative learning environment. Figma Pro supports offline access, so users can study anytime, anywhere, without relying on internet connectivity. With over 500,000 downloads and an average rating of 4.7 from 300 reviews, Figma Pro has become a preferred tool for students and lifelong learners aiming to improve knowledge retention, stay organized, and maximize study efficiency. The app combines simplicity, innovation, and proven learning techniques to transform the way users approach education and personal growth.",
+    "size": "12MB",
+    "reviews": 300,
+    "ratingAvg": 4.7,
+    "downloads": "0.5M",
+    "ratings": [
+      { "name": "1 star", "count": 5 },
+      { "name": "2 star", "count": 5 },
+      { "name": "3 star", "count": 20 },
+      { "name": "4 star", "count": 60 },
+      { "name": "5 star", "count": 210 }
+    ]
+  },
+  {
+    "image": "https://i.pinimg.com/736x/d4/ae/15/d4ae15cd55a65635867473f933922753.jpg",
+    "title": "Uber",
+    "companyName": "UrbanMove",
+    "id": 7,
+    "description": "Uber is a real-time transportation app designed to simplify commuting and enhance urban mobility. The app provides accurate public transport predictions, ride-hailing options, and route planning, enabling users to reach their destinations efficiently and reliably. Uber integrates multiple transport options including taxis, ride-sharing, bikes, and public transit to provide flexible and cost-effective solutions for commuting. Users can plan trips based on estimated arrival times, traffic conditions, and preferred travel modes. The app features real-time notifications, fare estimates, and easy booking options to ensure convenience and transparency. Safety is a top priority, with in-app communication between riders and drivers, live location tracking, and emergency support features. Uber also includes rewards programs and loyalty points, offering incentives to frequent users. The intuitive interface allows users to access past trips, save favorite locations, and share rides with friends or family. Integration with maps and GPS technology ensures accurate navigation and route optimization. With over 670,000 downloads and an average rating of 4.1 from 450 reviews, Uber has become a trusted app for daily commuting, traveling in new cities, and exploring urban areas efficiently. Its combination of real-time tracking, versatile transport options, and reliable service makes commuting simple, safe, and convenient for users worldwide.",
+    "size": "16MB",
+    "reviews": 450,
+    "ratingAvg": 4.1,
+    "downloads": "0.67M",
+    "ratings": [
+      { "name": "1 star", "count": 30 },
+      { "name": "2 star", "count": 20 },
+      { "name": "3 star", "count": 150 },
+      { "name": "4 star", "count": 150 },
+      { "name": "5 star", "count": 100 }
+    ]
+  },
+  {
+    "image": "https://i.pinimg.com/1200x/96/20/50/96205089c2f09c1c8fe6ef3121d93bec.jpg",
+    "title": "PhotoWave",
+    "companyName": "LensLab",
+    "id": 8,
+    "description": "PhotoWave is a professional-grade photo editing application designed to empower both amateur and professional photographers with advanced editing tools, creative effects, and easy-to-use functionality. The app offers a wide range of filters, layers, and customizable presets to enhance images and achieve professional-quality results. Users can adjust brightness, contrast, saturation, sharpness, and color balance, and utilize advanced tools like curves, masks, and gradient overlays for precision editing. PhotoWave supports multiple file formats and resolutions, allowing for seamless integration with other photography software and social media platforms. The app includes batch editing options, export presets, and direct sharing capabilities, enabling efficient workflow and fast publishing. A library of pre-designed templates and effects provides creative inspiration, while the intuitive interface makes complex editing accessible to beginners. Users can organize projects, save multiple versions, and apply non-destructive edits to maintain flexibility. With over 2.2 million downloads and an average rating of 4.8 from 1,500 reviews, PhotoWave has become a trusted platform for photographers looking to enhance, retouch, and creatively manipulate images. The combination of robust functionality, ease-of-use, and advanced creative tools makes PhotoWave an indispensable companion for anyone seeking professional photo editing capabilities directly on their mobile device.",
+    "size": "55MB",
+    "reviews": 1500,
+    "ratingAvg": 4.8,
+    "downloads": "2.2M",
+    "ratings": [
+      { "name": "1 star", "count": 20 },
+      { "name": "2 star", "count": 10 },
+      { "name": "3 star", "count": 50 },
+      { "name": "4 star", "count": 300 },
+      { "name": "5 star", "count": 1120 }
+    ]
+  },
+  {
+    "image": "https://i.pinimg.com/1200x/b1/94/46/b194462f1dce06e73f2dde005b5a53a6.jpg",
+    "title": "ChatSphere",
+    "companyName": "Commune",
+    "id": 9,
+    "description": "ChatSphere is a lightweight and secure messaging application designed to provide fast, reliable, and private communication for individuals and small teams. It offers end-to-end encryption to ensure that all messages, voice notes, images, and files shared between users remain confidential. ChatSphere supports one-on-one chats as well as group conversations, providing options for administrators to manage members and moderate content efficiently. The app includes a variety of features to enhance communication, such as self-destructing messages, read receipts, typing indicators, and media sharing capabilities. Users can also create and customize their profiles, set status messages, and use emoticons and stickers to express themselves more creatively. The intuitive user interface is designed to be simple yet effective, allowing seamless navigation and easy access to conversations. ChatSphere also supports offline messaging, so messages are sent automatically once the device reconnects to the internet. With over 340,000 downloads and an average rating of 3.9 from 220 reviews, ChatSphere is a trusted choice for those seeking a secure, fast, and functional messaging platform. Whether for personal use, connecting with friends, or coordinating small teams, ChatSphere combines simplicity, security, and essential communication tools in one streamlined application, making it easy for users to stay connected anytime, anywhere.",
+    "size": "25MB",
+    "reviews": 220,
+    "ratingAvg": 3.9,
+    "downloads": "0.34M",
+    "ratings": [
+      { "name": "1 star", "count": 60 },
+      { "name": "2 star", "count": 40 },
+      { "name": "3 star", "count": 50 },
+      { "name": "4 star", "count": 40 },
+      { "name": "5 star", "count": 30 }
+    ]
+  },
+  {
+    "image": "https://i.pinimg.com/1200x/58/64/00/586400bdc12607f8864c2fe9188603f1.jpg",
+    "title": "LanguageX",
+    "companyName": "LinguaTech",
+    "id": 10,
+    "description": "LanguageX is a dynamic language-learning application designed to help users master new languages through engaging micro-lessons, voice practice, and interactive games. The app covers multiple languages and caters to beginners as well as intermediate learners, making the process of acquiring new language skills fun and effective. LanguageX combines vocabulary building, grammar exercises, pronunciation training, and listening comprehension into bite-sized lessons that can fit easily into users’ daily routines. Voice recognition technology allows learners to practice speaking and receive instant feedback, improving pronunciation and confidence. The app also includes quizzes, flashcards, and game-like challenges to reinforce learning and maintain motivation. Users can track progress, set goals, and review past lessons to ensure steady improvement. The social feature allows learners to interact, practice with peers, and join language communities for additional support. With offline access, users can continue learning anytime without internet connectivity. LanguageX has over 950,000 downloads and an average rating of 4.3 from 950 reviews, proving its effectiveness and popularity. By integrating technology, gamification, and structured learning techniques, LanguageX provides a complete, enjoyable, and efficient language-learning experience for users who want to communicate confidently in new languages and expand their linguistic skills globally.",
+    "size": "30MB",
+    "reviews": 950,
+    "ratingAvg": 4.3,
+    "downloads": "0.95M",
+    "ratings": [
+      { "name": "1 star", "count": 60 },
+      { "name": "2 star", "count": 30 },
+      { "name": "3 star", "count": 120 },
+      { "name": "4 star", "count": 300 },
+      { "name": "5 star", "count": 440 }
+    ]
+  },
+  {
+    "image": "https://i.pinimg.com/1200x/0d/3e/f0/0d3ef00d5a4fc8c029acc075fdb2ee5e.jpg",
+    "title": "Spotify",
+    "companyName": "Spotify AB",
+    "id": 11,
+    "description": "Spotify is a globally recognized music streaming platform that allows users to listen to millions of songs, podcasts, and audiobooks instantly from any device. With personalized playlists, algorithm-driven recommendations, and curated content, Spotify ensures that users always have access to music and audio content that suits their tastes and moods. Users can create and share playlists, follow artists, explore new releases, and discover trending songs worldwide. The app supports offline listening, allowing users to download content and enjoy music without an internet connection. Spotify offers high-quality audio streaming and cross-platform synchronization, enabling a seamless experience across smartphones, tablets, desktops, and smart speakers. With a premium subscription, users benefit from ad-free playback, unlimited skips, and enhanced sound quality. Spotify’s podcast library includes shows on entertainment, education, news, and personal development, giving users a complete audio experience. Social features allow users to see what friends are listening to, collaborate on playlists, and share favorite tracks. With over 50 million downloads and an average rating of 4.7 from 20,000 reviews, Spotify has become a trusted companion for music lovers seeking personalized, convenient, and high-quality audio streaming. It combines an extensive music library, intelligent recommendations, and an intuitive interface to provide an unparalleled listening experience for millions worldwide.",
+    "size": "35MB",
+    "reviews": "20K",
+    "ratingAvg": 4.7,
+    "downloads": "50M",
+    "ratings": [
+      { "name": "1 star", "count": 50000 },
+      { "name": "2 star", "count": 30000 },
+      { "name": "3 star", "count": 150000 },
+      { "name": "4 star", "count": 600000 },
+      { "name": "5 star", "count": 1400000 }
+    ]
+  },
+  {
+    "image": "https://i.pinimg.com/1200x/08/1e/7a/081e7aa33cbdaeedc19fb199e622fd0e.jpg",
+    "title": "Instagram",
+    "companyName": "Meta",
+    "id": 12,
+    "description": "Instagram is a widely used social media platform that allows users to share photos, videos, and stories, connect with friends, and discover content from around the world. With a focus on visual storytelling, Instagram enables users to post high-quality media, apply creative filters, and use editing tools to enhance content. Users can follow friends, celebrities, influencers, and brands, interacting through likes, comments, and private messages. The app also provides features such as Stories, Reels, and IGTV for temporary content, short-form videos, and long-form video uploads respectively. Advanced algorithms personalize the feed to show relevant content based on user behavior and preferences. Instagram includes social commerce options, allowing users to explore and purchase products directly through the app. The Explore tab helps users discover trending posts, new accounts, and interest-based communities. Privacy controls enable users to manage who sees their content and interact with their profile. With over 70 million downloads and an average rating of 4.6 from 35,000 reviews, Instagram has become an essential platform for personal expression, brand promotion, and global communication. Its combination of creativity, engagement, and connectivity provides users with a visually rich social experience that connects people and communities worldwide.",
+    "size": "40MB",
+    "reviews": "35K",
+    "ratingAvg": 4.6,
+    "downloads": "70M",
+    "ratings": [
+      { "name": "1 star", "count": 40000 },
+      { "name": "2 star", "count": 25000 },
+      { "name": "3 star", "count": 300000 },
+      { "name": "4 star", "count": 800000 },
+      { "name": "5 star", "count": 2500000 }
+    ]
+  },
+  {
+    "image": "https://i.pinimg.com/736x/e3/12/55/e31255469154042ab3c003a0fc3ce9b9.jpg",
+    "title": "TikTok",
+    "companyName": "ByteDance",
+    "id": 13,
+    "description": "TikTok is a global short-video platform that allows users to create, share, and explore engaging video content across a wide range of topics including entertainment, education, comedy, lifestyle, and trends. The app’s intuitive editing tools, effects, filters, and music library make video creation accessible for everyone, from casual users to aspiring influencers. TikTok uses a powerful algorithm to recommend personalized content, ensuring users discover videos suited to their interests and preferences. Features such as Duets, Stitch, and live streaming enable collaborative content creation and interactive engagement. Users can participate in trending challenges, showcase their talents, and connect with a global audience. The app also supports direct messaging, notifications for favorite creators, and tools to monitor engagement on uploaded videos. TikTok provides educational content, tutorials, and tips from experts, expanding its value beyond entertainment. The platform emphasizes creativity, self-expression, and community building while maintaining moderation tools to ensure a safe environment. With over 80 million downloads and an average rating of 4.5 from 40,000 reviews, TikTok has become a cultural phenomenon, offering a dynamic space for entertainment, networking, and creative expression. The app’s combination of simplicity, engagement, and advanced recommendation technology allows users to explore, create, and enjoy videos anytime, anywhere, making it one of the most popular social media platforms worldwide.",
+    "size": "42MB",
+    "reviews": "40K",
+    "ratingAvg": 4.5,
+    "downloads": "80M",
+    "ratings": [
+      { "name": "1 star", "count": 50000 },
+      { "name": "2 star", "count": 40000 },
+      { "name": "3 star", "count": 200000 },
+      { "name": "4 star", "count": 900000 },
+      { "name": "5 star", "count": 2850000 }
+    ]
+  },
+  {
+    "image": "https://i.pinimg.com/736x/e6/85/55/e685555d3879dd2407d668086ee7208a.jpg",
+    "title": "WhatsApp",
+    "companyName": "Meta",
+    "id": 14,
+    "description": "WhatsApp is a leading messaging and calling application designed to provide secure, reliable, and fast communication across the globe. It supports one-on-one messaging, group chats, voice and video calls, multimedia sharing, and document exchange. WhatsApp utilizes end-to-end encryption to ensure privacy and security of all conversations, making it a trusted platform for both personal and professional communication. Users can share text, photos, videos, voice notes, location, and files seamlessly, with real-time notifications and message delivery status indicators. The app supports voice and video calls with high-quality audio and video, even on lower bandwidth connections. WhatsApp Web and desktop apps allow users to stay connected across multiple devices, ensuring continuity of conversations. Group management features, such as admin controls, mute options, and participant monitoring, make team communication efficient. Users can create custom profiles, set statuses, and manage privacy settings to control visibility. With over 90 million downloads and an average rating of 4.7 from 32,000 reviews, WhatsApp remains a preferred messaging app worldwide. Its combination of ease-of-use, advanced features, security, and cross-platform support provides an all-in-one solution for global communication, making WhatsApp indispensable for personal and professional connections.",
+    "size": "30MB",
+    "reviews": "32K",
+    "ratingAvg": 4.7,
+    "downloads": "90M",
+    "ratings": [
+      { "name": "1 star", "count": 30000 },
+      { "name": "2 star", "count": 20000 },
+      { "name": "3 star", "count": 200000 },
+      { "name": "4 star", "count": 800000 },
+      { "name": "5 star", "count": 2100000 }
+    ]
+  },
+  {
+    "image": "https://i.pinimg.com/736x/99/5e/e8/995ee8871bf7e624819699535f74248b.jpg",
+    "title": "YouTube",
+    "companyName": "Google",
+    "id": 15,
+    "description": "YouTube is the world’s largest video-sharing platform that allows users to watch, upload, and share videos covering an infinite range of topics, from entertainment, education, news, lifestyle, to tutorials and live streaming events. It offers personalized recommendations, playlists, and subscriptions to channels, helping users discover content tailored to their interests. Users can upload their own videos, apply editing tools, add music, captions, and thumbnails, and engage with their audience through comments, likes, and shares. YouTube also supports monetization for creators, live streaming, community posts, and analytics to track engagement and growth. The platform’s mobile and desktop versions are optimized for seamless playback, offline downloads, and background listening. With features like YouTube Shorts, Premium subscription, and integration with Google services, the app delivers a comprehensive multimedia experience. YouTube’s commitment to accessibility includes subtitles, multiple language support, and adaptive streaming quality to cater to various devices and network conditions. With over 100 million downloads and an average rating of 4.8 from 50,000 reviews, YouTube continues to be a leading platform for content creators and viewers alike. It provides endless opportunities for entertainment, education, collaboration, and global engagement, making it a central hub for video content consumption worldwide.",
+    "size": "50MB",
+    "reviews": "50K",
+    "ratingAvg": 4.8,
+    "downloads": "100M",
+    "ratings": [
+      { "name": "1 star", "count": 40000 },
+      { "name": "2 star", "count": 30000 },
+      { "name": "3 star", "count": 200000 },
+      { "name": "4 star", "count": 1000000 },
+      { "name": "5 star", "count": 3800000 }
+    ]
+  },
+  {
+    "image": "https://i.pinimg.com/736x/0c/17/30/0c1730002660896c6ac92a88b197012b.jpg",
+    "title": "Messenger",
+    "companyName": "Meta",
+    "id": 16,
+    "description": "Messenger is a versatile instant messaging application that provides text, voice, and video communication across mobile and desktop platforms. Developed by Meta, Messenger allows users to connect with friends, family, and colleagues instantly, offering features such as group chats, multimedia sharing, stickers, GIFs, reactions, and voice notes. Users can make one-on-one voice and video calls or host group calls with high-quality performance. Messenger integrates seamlessly with Facebook, allowing users to access social media contacts and communicate effortlessly. The app supports message reactions, status updates, and story sharing, providing an interactive experience. Security is ensured with privacy settings, message controls, and encryption for sensitive conversations. Messenger also includes chat customization, searchable conversations, and integration with external services like games, shopping, and payment options. With over 65 million downloads and an average rating of 4.6 from 28,000 reviews, Messenger has become a key communication tool globally. Its combination of real-time messaging, multimedia support, cross-platform connectivity, and social integration makes it a comprehensive platform for personal, social, and professional communication, enhancing connectivity and engagement for millions of users worldwide.",
+    "size": "28MB",
+    "reviews": "28K",
+    "ratingAvg": 4.6,
+    "downloads": "65M",
+    "ratings": [
+      { "name": "1 star", "count": 25000 },
+      { "name": "2 star", "count": 20000 },
+      { "name": "3 star", "count": 150000 },
+      { "name": "4 star", "count": 750000 },
+      { "name": "5 star", "count": 1900000 }
+    ]
+  },
+  {
+    "image": "https://i.pinimg.com/1200x/e7/52/61/e752616a369c4749b2015877504c740e.jpg",
+    "title": "Snapchat",
+    "companyName": "Snap Inc.",
+    "id": 17,
+    "description": "Snapchat is a multimedia messaging app that allows users to send ephemeral messages, images, and videos to friends and groups. Its unique feature of disappearing content promotes casual, real-time communication, making interactions fun and spontaneous. Snapchat offers creative tools including filters, lenses, stickers, text overlays, and augmented reality effects to enhance photos and videos. Users can share Stories, showcasing daily moments that disappear after 24 hours, and explore Discover content featuring news, entertainment, and original shows. The app supports voice and video calls, group chats, and interactive Bitmoji avatars, providing engaging ways to communicate. Snapchat’s privacy and security features allow users to control who can view their content and maintain personal boundaries. Snap Map provides location-based interactions, enabling users to see friends’ activities on a map with permission. With over 45 million downloads and an average rating of 4.4 from 18,000 reviews, Snapchat has become a platform for creative expression, social networking, and entertainment. Its combination of ephemeral messaging, multimedia creativity, and interactive features offers users an immersive and dynamic way to communicate and share moments with friends worldwide.",
+    "size": "38MB",
+    "reviews": "18K",
+    "ratingAvg": 4.4,
+    "downloads": "45M",
+    "ratings": [
+      { "name": "1 star", "count": 20000 },
+      { "name": "2 star", "count": 15000 },
+      { "name": "3 star", "count": 100000 },
+      { "name": "4 star", "count": 450000 },
+      { "name": "5 star", "count": 1200000 }
+    ]
+  },
+  {
+    "image": "https://i.pinimg.com/1200x/72/a0/50/72a0500ff35991d147a6b48e4bffc721.jpg",
+    "title": "Netflix",
+    "companyName": "Netflix Inc.",
+    "id": 18,
+    "description": "Netflix is a premium streaming service that provides a vast library of movies, TV shows, documentaries, and original content accessible anytime and anywhere. The app offers personalized recommendations based on viewing history, ratings, and preferences, ensuring users discover new content suited to their tastes. Netflix supports multiple user profiles, parental controls, offline downloads, and high-definition streaming for optimal viewing experiences across devices such as smartphones, tablets, smart TVs, and computers. Its library includes a diverse range of genres including drama, action, comedy, horror, documentaries, animation, and global content, making it suitable for all ages and interests. Netflix Originals showcase exclusive series, films, and specials that have become cultural phenomena worldwide. The platform integrates features like skip intros, resume watching, content ratings, and subtitles to enhance accessibility and convenience. With over 60 million downloads and an average rating of 4.7 from 22,000 reviews, Netflix continues to revolutionize entertainment consumption by combining convenience, diversity, and high-quality content, providing users with a personalized and immersive streaming experience.",
+    "size": "45MB",
+    "reviews": "22K",
+    "ratingAvg": 4.7,
+    "downloads": "60M",
+    "ratings": [
+      { "name": "1 star", "count": 25000 },
+      { "name": "2 star", "count": 20000 },
+      { "name": "3 star", "count": 150000 },
+      { "name": "4 star", "count": 750000 },
+      { "name": "5 star", "count": 1800000 }
+    ]
+  },
+  {
+    "image": "https://i.pinimg.com/1200x/ef/fb/1a/effb1aa98337755709f45661e37d3fe5.jpg",
+    "title": "Google Maps",
+    "companyName": "Google",
+    "id": 19,
+    "description": "Google Maps is a comprehensive navigation and mapping application that allows users to explore and navigate the world with ease. The app provides accurate, real-time GPS directions for driving, walking, cycling, and public transportation, ensuring users reach their destinations efficiently. Google Maps offers detailed maps, street views, satellite imagery, and 3D representations of locations, helping users visualize their surroundings. Users can search for businesses, restaurants, landmarks, and points of interest, read reviews, check operating hours, and find the best routes to their destinations. The platform also provides live traffic updates, alternative route suggestions, and notifications about road closures or delays, making navigation seamless and reliable. Google Maps integrates with other Google services, allowing users to save favorite places, share locations, and discover local attractions through personalized recommendations. With over 85 million downloads and an average rating of 4.8 from 30,000 reviews, Google Maps is widely regarded as an essential tool for travel, commuting, and exploration. Its combination of precision, user-friendly design, and rich features makes it a go-to app for individuals seeking reliable navigation, detailed mapping information, and real-time updates. Google Maps continues to enhance the way people interact with the world, providing a trusted, interactive, and informative mapping experience that empowers users to travel confidently and efficiently.",
+    "size": "60MB",
+    "reviews": "30K",
+    "ratingAvg": 4.8,
+    "downloads": "85M",
+    "ratings": [
+      { "name": "1 star", "count": 20000 },
+      { "name": "2 star", "count": 20000 },
+      { "name": "3 star", "count": 200000 },
+      { "name": "4 star", "count": 800000 },
+      { "name": "5 star", "count": 2800000 }
+    ]
+  },
+  {
+    "image": "https://i.pinimg.com/736x/3f/83/96/3f839641f6a3276b81ea2fc0b16f7a8b.jpg",
+    "title": "Amazon",
+    "companyName": "Amazon Inc.",
+    "id": 20,
+    "description": "Amazon is a leading e-commerce platform that allows users to shop millions of products across various categories, including electronics, fashion, home, and groceries. The app provides a seamless online shopping experience with secure payment options, fast delivery, and easy order tracking. Users can browse products with detailed descriptions, images, reviews, and ratings to make informed purchasing decisions. Amazon offers personalized recommendations based on browsing and purchase history, helping users discover relevant products. The platform includes features like one-click ordering, wish lists, subscription services, and deals of the day, enhancing convenience and savings for customers. Prime members benefit from additional perks, including free and expedited shipping, exclusive content, and early access to deals. Amazon supports multiple devices and provides notifications for order updates, shipping status, and promotional offers. With over 75 million downloads and an average rating of 4.6 from 25,000 reviews, Amazon has become a trusted and widely used online shopping solution worldwide. Its combination of vast product selection, reliable delivery, competitive pricing, and user-friendly interface makes Amazon a preferred choice for both casual shoppers and frequent buyers. By continually innovating and improving the shopping experience, Amazon remains at the forefront of e-commerce, offering convenience, reliability, and a comprehensive shopping platform to millions of users globally.",
+    "size": "55MB",
+    "reviews": "25K",
+    "ratingAvg": 4.6,
+    "downloads": "75M",
+    "ratings": [
+      { "name": "1 star", "count": 25000 },
+      { "name": "2 star", "count": 20000 },
+      { "name": "3 star", "count": 150000 },
+      { "name": "4 star", "count": 700000 },
+      { "name": "5 star", "count": 1750000 }
+    ]
+  }
+]
